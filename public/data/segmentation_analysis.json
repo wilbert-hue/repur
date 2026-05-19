@@ -1,28 +1,46 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Approach": {
+      "Disease centric": {},
+      "Target centric": {},
+      "Drug centric": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Drug Type": {
+      "Small molecules": {},
+      "Biologics": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Drug Status": {
+      "Commercialized Drugs": {},
+      "Pipeline Drugs": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Dosage Form": {
+      "Nasal Sprays / Nasal Liquids": {},
+      "Sublingual Films / Tablets": {},
+      "Buccal Films": {},
+      "Topical Creams": {},
+      "Topical Foams": {},
+      "Topical Gels / Lotions": {},
+      "Extended-Release Capsules / Tablets": {},
+      "Injectable / Depot Formulations": {},
+      "Inhaled Formulations": {},
+      "Others (Suppositories & Others)": {}
+    },
+    "By Therapeutic Focus": {
+      "CNS and Neurology": {},
+      "Pain Management": {},
+      "Migraine and Acute Neurological Episodes": {},
+      "Addiction / Rescue Therapy": {},
+      "Dermatology": {},
+      "Women's Health": {},
+      "Respiratory / Allergy": {},
+      "Infectious / Anti-Inflammatory Diseases": {},
+      "Gastrointestinal": {},
+      "Others (Urology & Others)": {}
+    },
+    "By Distribution Channel": {
+      "Hospital Pharmacies": {},
+      "Retail Pharmacies": {},
+      "Online Pharmacies": {}
     },
     "By Region": {
       "North America": {
